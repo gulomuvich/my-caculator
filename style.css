@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #000;
+  font-family:  Arial, sans-serif;
+}
+
+.calculator {
+  width: 400px;
+  background: #1c1c1e;
+  border-radius: 48px;
+  padding: 28px 20px 32px;
+}
+
+#display-wrap {
+  text-align: right;
+  padding: 10px 12px 18px;
+  min-height: 110px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+#expression {
+  font-size: 18px;
+  color: #888;
+  min-height: 24px;
+  word-break: break-all;
+}
+
+#display {
+  width: 100%;
+  font-size: 68px;
+  font-weight: 200;
+  color: #fff;
+  background: transparent;
+  border: none;
+  text-align: right;
+  padding: 0;
+  line-height: 1;
+  word-break: break-all;
+  pointer-events: none;
+}
+
+#keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+button {
+  height: 72px;
+  border-radius: 50%;
+  border: none;
+  font-size: 28px;
+  font-weight: 400;
+  cursor: pointer;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.08s;
+}
+
+button:hover {
+  opacity: 0.85;
+  transform: scale(1.06);
+  transition: transform 0.1s, opacity 0.1s;
+}
+
+button:active {
+  opacity: 0.6;
+  transform: scale(0.94);
+  transition: transform 0.08s, opacity 0.08s;
+}
+
+.gray-btn:hover {
+  background: #c0c0c0;
+}
+
+.dark-btn:hover {
+  background: #4a4a4c;
+}
+
+.operator-btn:hover {
+  background: #ffb340;
+}
+
+.operator-btn.active:hover {
+  background: #f0f0f0;
+}
+
+.gray-btn {
+  background: #a5a5a5;
+  color: #1c1c1e;
+}
+
+.dark-btn {
+  background: #333335;
+  color: #fff;
+}
+
+.operator-btn {
+  background: #ff9f0a;
+  color: #fff;
+  font-size: 32px;
+}
+
+.operator-btn.active {
+  background: #fff;
+  color: #ff9f0a;
+}
+
+.zero-btn {
+  border-radius: 36px;
+  grid-column: span 2;
+  justify-content: flex-start;
+  padding-left: 26px;
+}
